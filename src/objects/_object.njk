@@ -1,0 +1,75 @@
+---
+layout: layout.njk
+
+pageClass: "page-object"
+pageCss: "/assets/css/object.css"
+
+pagination:
+  data: objects
+  size: 1
+  alias: obj
+permalink: "/objects/{{ obj.id }}/index.html"
+---
+
+<a href="/objects/" class="back">
+  <span>Back to Objects</span>
+</a>
+
+<div class="detail">
+  <div class="detail-media">
+    <img src="{{ obj.img }}" alt="{{ obj.name or obj.title }}">
+  </div>
+
+  <div class="detail-info">
+    {# 这里显示 “001 · Quiet Key” 这样的组合 #}
+    <h1>{{ obj.title }} · {{ obj.name }}</h1>
+
+    {% if obj.meta %}
+      <p class="meta">{{ obj.meta }}</p>
+    {% endif %}
+
+    {% if obj.desc %}
+      <p class="lead">{{ obj.desc }}</p>
+    {% endif %}
+
+    {% if obj.what %}
+      <h2>What it is</h2>
+      <p>{{ obj.what }}</p>
+    {% endif %}
+
+    {% if obj.how and obj.how.length %}
+      <h2>How it’s used</h2>
+      <ol>
+        {% for step in obj.how %}
+          <li>{{ step }}</li>
+        {% endfor %}
+      </ol>
+    {% endif %}
+
+    {% if obj.rules %}
+      <h2>Rules</h2>
+      <ul>
+        {% if obj.rules.expires %}
+          <li><b>Expires:</b> {{ obj.rules.expires }}</li>
+        {% endif %}
+        {% if obj.rules.transfer %}
+          <li><b>Transfer:</b> {{ obj.rules.transfer }}</li>
+        {% endif %}
+        {% if obj.rules.revocable %}
+          <li><b>Revocable:</b> {{ obj.rules.revocable }}</li>
+        {% endif %}
+      </ul>
+    {% endif %}
+
+    {% if obj.example %}
+      <h2>NYC example</h2>
+      <p>{{ obj.example }}</p>
+    {% endif %}
+
+    <button class="btn" data-order-id="{{ obj.id }}">
+      Order this capability
+    </button>
+
+   
+  </div>
+</div>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{{ title }}</title>
+
+  <link rel="stylesheet" href="/assets/css/site.css" />
+  {# Optional extra CSS per-page #}
+  {% if pageCss %}
+    <link rel="stylesheet" href="{{ pageCss }}" />
+  {% endif %}
+</head>
+
+<body class="{{ pageClass | default('') }}">
+
+
+  <header class="header">
+    <nav class="nav">
+      <a href="/objects/">Archive</a>
+      <a href="/order/" class="nav-cart">
+  <img src="/assets/img/cart.png" alt="Order list" class="nav-cart-icon">
+  <span id="orderCount" class="pill">0</span>
+</a>
+
+    </nav>
+  </header>
+
+  <main class="wrap">
+    {{ content | safe }}
+  </main>
+
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

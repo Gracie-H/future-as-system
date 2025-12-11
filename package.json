@@ -1,0 +1,16 @@
+{
+    "name": "future-as-system",
+    "private": true,
+    "type": "module",
+    "scripts": {
+      "build": "eleventy --config=.eleventy.cjs",
+      "serve": "eleventy --serve --config=.eleventy.cjs",
+      "server": "node server/index.js",
+      "dev": "concurrently -k \"npm:serve\" \"npm:server\""
+    },
+    "dependencies": {
+      "@11ty/eleventy": "^2.0.1",
+      "concurrently": "^9.0.1",
+      "ws": "^8.18.0"
+    }
+  }  

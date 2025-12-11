@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "001",
+    "name": "Quiet Key",
+    "img": "/assets/img/objects/1.png",
+    "meta": "Zone-bound · Night use · Reverse permission",
+    "desc": "A resident-only reverse permission that briefly puts your own block into Quiet Mode at night.",
+    "what": "A limited power that lets residents trigger short Quiet Mode windows inside their registered zone.",
+    "how": [
+      "Use the key when noise in your block becomes intolerable at night.",
+      "Quiet Mode temporarily suppresses designated noisy activities in your zone.",
+      "After the short window, the zone returns to normal and the key enters cooldown."
+    ],
+    "rules": {
+      "expires": "One short window per night; each activation has a fixed duration and cooldown.",
+      "transfer": "Non-transferable; bound to the resident and home zone.",
+      "revocable": "Yes, if repeatedly abused or used outside intended conditions."
+    },
+    "example": "Two neighbors trigger Quiet Key within 10 minutes on the same street, briefly dimming bar and delivery noise for 15 minutes."
+  },
+  {
+    "id": 2,
+    "title": "002",
+    "name": "Material Passport",
+    "img": "/assets/img/objects/2.png",
+    "meta": "Lifecycle record · Event-based · Privacy-preserving",
+    "desc": "A material credential that lets an object carry its verifiable lifecycle record.",
+    "what": "A passport tied to an item that records events like origin, repair, reuse, and recycling instead of personal identities.",
+    "how": [
+      "Scan the passport when an item is repaired, reused, or correctly recycled.",
+      "Each action writes an anonymous lifecycle event to the item’s record.",
+      "Future services read the history to decide rewards, fees, or access."
+    ],
+    "rules": {
+      "expires": "Persists for the item’s lifetime, until final disposal.",
+      "transfer": "Follows the item whenever it changes hands.",
+      "revocable": "Only fraudulent or invalid events can be corrected, with trace."
+    },
+    "example": "A jacket with a strong repair history gets access to a priority resale channel with better fees."
+  },
+  {
+    "id": 3,
+    "title": "003",
+    "name": "Queue Slot Pass",
+    "img": "/assets/img/objects/3.png",
+    "meta": "Time-slot · Check-in window · No resale",
+    "desc": "A time-slot pass that turns waiting into an allocated service window instead of a physical line.",
+    "what": "A credential that reserves a guaranteed service window for scarce services like clinics, offices, or programs.",
+    "how": [
+      "Reserve a slot that shows service type, time range, and latest check-in time.",
+      "Arrive and check in within the window to be activated into the queue.",
+      "The system must serve you during that window or compensate if it fails."
+    ],
+    "rules": {
+      "expires": "Valid only for the stated time slot and check-in window.",
+      "transfer": "No resale; at most one logged gift transfer if allowed.",
+      "revocable": "May be downgraded or limited if repeatedly missed or abused."
+    },
+    "example": "You book a DMV slot and miss it twice; your future options shift toward off-peak times."
+  },
+  {
+    "id": 4,
+    "title": "004",
+    "name": "Proof Capsule",
+    "img": "/assets/img/objects/4.png",
+    "meta": "Result-only · Time-limited · Revocable",
+    "desc": "A sealed credential that shows only a proof result instead of raw data.",
+    "what": "A capsule that turns personal data into a temporary PASS/FAIL/Within-range decision for a specific scenario.",
+    "how": [
+      "Choose a proof type, such as resident status or income range, and mint a capsule.",
+      "Present the capsule via QR or NFC at the point of use.",
+      "The verifier sees only the result and validity, then grants or denies access."
+    ],
+    "rules": {
+      "expires": "Valid only until its stated expiry time or after a single use window.",
+      "transfer": "Shareable as a independent proof object, but not editable by others.",
+      "revocable": "Can be revoked early; revocation and use are logged, not raw data."
+    },
+    "example": "You show a Proof Capsule to get a transit discount; the system sees that you are eligible without seeing your salary."
+  },
+  {
+    "id": 5,
+    "title": "005",
+    "name": "IdentitySlice Wallet",
+    "img": "/assets/img/objects/5.png",
+    "meta": "Minimal disclosure · Slice-based · Non-transferable",
+    "desc": "A wallet of small identity slices that each answer only one eligibility question.",
+    "what": "A set of cards where each slice proves a single condition (like Resident or 21+) with a simple YES/NO.",
+    "how": [
+      "Pick the slice that matches the requirement of the service you want to access.",
+      "Present or tap the slice so the system can read the YES/NO result.",
+      "The system grants or denies access based on that single condition only."
+    ],
+    "rules": {
+      "expires": "Each slice has its own validity period and must be renewed.",
+      "transfer": "Slices are bound to you and cannot be sold or lent.",
+      "revocable": "Specific slices can be suspended without deleting your entire identity."
+    },
+    "example": "You show a 21+ slice to enter a venue; the scanner receives YES but never sees your full ID details."
+  },
+  {
+    "id": 6,
+    "title": "006",
+    "name": "UndoPay Stamp",
+    "img": "/assets/img/objects/6.png",
+    "meta": "Payment undo window · Pending → Locked",
+    "desc": "A payment stamp that adds a short undo window to everyday transactions.",
+    "what": "A stamp attached to each payment that keeps it in a reversible Pending state for a brief countdown.",
+    "how": [
+      "Pay normally; the payment appears in your wallet with an UndoPay countdown.",
+      "During the window, cancel the transaction in one tap if needed.",
+      "When the timer ends, the payment locks and settles as a normal transfer."
+    ],
+    "rules": {
+      "expires": "Undo is only possible during the configured countdown window.",
+      "transfer": "N/A; it wraps a payment rather than being traded itself.",
+      "revocable": "Frequent undos can trigger limits or extra checks; all actions are logged."
+    },
+    "example": "You accidentally double-pay at a kiosk and use the UndoPay Stamp to cancel one of the two transactions within 10 minutes."
+  },
+  {
+    "id": 7,
+    "title": "007",
+    "name": "SpendNote",
+    "img": "/assets/img/objects/7.png",
+    "meta": "Expiring balance · Non-essential spend",
+    "desc": "A short-term spending note for non-essential purchases that must be used before it expires.",
+    "what": "A wallet note that holds value plus an expiry timer, designed to keep money circulating instead of hoarded.",
+    "how": [
+      "Receive SpendNotes earmarked for food, retail, or entertainment.",
+      "At checkout, the system spends the notes that are closest to expiry first.",
+      "Your receipt shows which notes were used and how much time they had left."
+    ],
+    "rules": {
+      "expires": "Each note decays to zero at its expiry time and cannot be revived.",
+      "transfer": "Transfer is limited or disallowed to prevent secondary markets.",
+      "revocable": "Notes are not revoked individually; they simply expire, and misuse can affect future allocations."
+    },
+    "example": "You get a 24-hour SpendNote for neighborhood restaurants; if you don’t use it by tomorrow, it simply disappears."
+  },
+  {
+    "id": 8,
+    "title": "008",
+    "name": "BorrowTag",
+    "img": "/assets/img/objects/8.png",
+    "meta": "Borrow licence · Return discipline · Zone-bound",
+    "desc": "A temporary borrowing licence for shared items, focused on use and return rather than ownership.",
+    "what": "A tag attached to a shared item that grants you the right to use it until a clearly stated return time.",
+    "how": [
+      "Activate the BorrowTag when you check out a shared item.",
+      "Use the item within the allowed zone and time window.",
+      "Return it on time so your future borrowing options stay strong."
+    ],
+    "rules": {
+      "expires": "Valid until the stated return-by time; afterwards it counts as late.",
+      "transfer": "Cannot be casually passed on; any hand-over must be recorded.",
+      "revocable": "Chronic late returns reduce access to rare items and can suspend your borrowing rights."
+    },
+    "example": "You borrow a shared toolkit with a BorrowTag; returning it late twice means you can only borrow low-demand tools next month."
+  },
+  {
+    "id": 9,
+    "title": "009",
+    "name": "Capacity Coin+",
+    "img": "/assets/img/objects/9.png",
+    "meta": "Zone · Time window · Load tier",
+    "desc": "A capacity token that represents short-term permission to move through a specific zone under a given load.",
+    "what": "An upgraded city coin that allocates a share of movement capacity in a zone for a defined time window and load tier.",
+    "how": [
+      "Acquire Capacity Coin+ for a specific zone and time window.",
+      "Use it to enter or traverse that zone while total active capacity is managed.",
+      "After the window ends, the coin expires or weakens and cannot be stockpiled."
+    ],
+    "rules": {
+      "expires": "Valid only in the stated zone and time; expires or decays afterwards.",
+      "transfer": "Limited or no transfer to prevent hoarding and speculation.",
+      "revocable": "Can be recalled in emergencies with compensation, and misuse can restrict future allocations."
+    },
+    "example": "You hold a Capacity Coin+ for a high-load bridge at 6–7pm; during an emergency, it is recalled and you receive compensation and a future off-peak credit."
+  }
+]

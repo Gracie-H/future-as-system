@@ -1,0 +1,17 @@
+---
+layout: layout.njk
+title: Objects
+pageClass: page-archive
+---
+
+<div class="grid">
+
+  {% for obj in objects %}
+    <a class="card" href="/objects/{{ obj.id }}/">
+    
+      <img src="{{ obj.img }}" alt="{{ obj.title }}">
+      <div class="title">{{ obj.title }}</div>
+      
+    </a>
+  {% endfor %}
+</div>
