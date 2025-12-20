@@ -107,7 +107,7 @@ function setupOrderPage() {
        
 
         const code = String(item.id);
-        src = `/assets/img/objects/${code}.png`;
+        src = `assets/img/objects/${code}.png`;
       }
 
       imgEl.src = src;
