@@ -1,12 +1,14 @@
+const objects = require("./src/_data/objects.json");
+
 module.exports = function (eleventyConfig) {
-  eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+
+  eleventyConfig.addGlobalData("objects", objects);
 
   return {
     dir: {
       input: "src",
-      output: "_site",
-      includes: "_includes"
-    },
-    templateFormats: ["njk", "md", "html"]
+      includes: "_includes",
+      output: "_site"
+    }
   };
 };
