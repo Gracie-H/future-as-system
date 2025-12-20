@@ -107,7 +107,7 @@ function setupOrderPage() {
        
 
         const code = String(item.id);
-        src = `/assets/img/objects/${code}.png`;
+        src = `assets/img/objects/${code}.png`;
       }
 
       imgEl.src = src;
@@ -409,15 +409,15 @@ function initHomeHotspots() {
   const ctx = canvas.getContext("2d");
 
   const OBJECTS = [
-    { id: 1, code: "001", img: "/assets/img/objects/1.png" },
-    { id: 2, code: "002", img: "/assets/img/objects/2.png" },
-    { id: 3, code: "003", img: "/assets/img/objects/3.png" },
-    { id: 4, code: "004", img: "/assets/img/objects/4.png" },
-    { id: 5, code: "005", img: "/assets/img/objects/5.png" },
-    { id: 6, code: "006", img: "/assets/img/objects/6.png" },
-    { id: 7, code: "007", img: "/assets/img/objects/7.png" },
-    { id: 8, code: "008", img: "/assets/img/objects/8.png" },
-    { id: 9, code: "009", img: "/assets/img/objects/9.png" }
+    { id: 1, code: "001", img: "assets/img/objects/1.png" },
+    { id: 2, code: "002", img: "assets/img/objects/2.png" },
+    { id: 3, code: "003", img: "assets/img/objects/3.png" },
+    { id: 4, code: "004", img: "assets/img/objects/4.png" },
+    { id: 5, code: "005", img: "assets/img/objects/5.png" },
+    { id: 6, code: "006", img: "assets/img/objects/6.png" },
+    { id: 7, code: "007", img: "assets/img/objects/7.png" },
+    { id: 8, code: "008", img: "assets/img/objects/8.png" },
+    { id: 9, code: "009", img: "assets/img/objects/9.png" }
   ];
 
   let gridDots = [];
