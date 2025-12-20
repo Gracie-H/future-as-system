@@ -1,14 +1,16 @@
-const objects = require("./src/_data/objects.json");
-
 module.exports = function (eleventyConfig) {
 
-  eleventyConfig.addGlobalData("objects", objects);
+  eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+
+
+  eleventyConfig.setPathPrefix("/future-as-system/");
 
   return {
     dir: {
       input: "src",
+      output: "_site",
       includes: "_includes",
-      output: "_site"
-    }
+      data: "_data",
+    },
   };
 };
